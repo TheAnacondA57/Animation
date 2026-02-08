@@ -7,6 +7,7 @@ import { Sequence3Benefits } from "./sequences/Sequence3_Benefits";
 import { Sequence4Social } from "./sequences/Sequence4_Social";
 import { Sequence5CTA } from "./sequences/Sequence5_CTA";
 import {
+  DURATION_IN_FRAMES,
   VIDEO_FPS,
   VIDEO_HEIGHT,
   VIDEO_WIDTH,
@@ -15,11 +16,11 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      {/* Composition principale - Trailer complet ~111s (ralenti 1.8x) */}
+      {/* Composition principale - Trailer complet */}
       <Composition
         id="FreshParkTrailer"
         component={FreshParkTrailer}
-        durationInFrames={3348}
+        durationInFrames={DURATION_IN_FRAMES}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -29,7 +30,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Sequence1-Hook"
         component={Sequence1Hook}
-        durationInFrames={756}
+        durationInFrames={420}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -37,7 +38,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Sequence2-Solution"
         component={Sequence2Solution}
-        durationInFrames={702}
+        durationInFrames={819}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -45,7 +46,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Sequence3-Benefits"
         component={Sequence3Benefits}
-        durationInFrames={918}
+        durationInFrames={470}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -53,7 +54,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Sequence4-Social"
         component={Sequence4Social}
-        durationInFrames={432}
+        durationInFrames={240}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}
@@ -61,7 +62,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Sequence5-CTA"
         component={Sequence5CTA}
-        durationInFrames={540}
+        durationInFrames={300}
         fps={VIDEO_FPS}
         width={VIDEO_WIDTH}
         height={VIDEO_HEIGHT}

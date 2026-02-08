@@ -13,28 +13,28 @@ export const FreshParkTrailer: React.FC = () => {
         <Audio src={staticFile("audio/background-music.mp3")} volume={0.35} />
       </Sequence>
 
-      {/* SEQUENCE 1: HOOK (0:00 - 0:14) */}
+      {/* SEQUENCE 1: HOOK (0-420, 420f) */}
       <Sequence from={0} durationInFrames={420}>
         <Sequence1Hook />
       </Sequence>
 
-      {/* SÉQUENCE 2: SOLUTION (0:14 - 0:27) */}
-      <Sequence from={420} durationInFrames={390}>
+      {/* SÉQUENCE 2: SOLUTION (420-1239, 819f) */}
+      <Sequence from={420} durationInFrames={819}>
         <Sequence2Solution />
       </Sequence>
 
-      {/* SÉQUENCE 3: BÉNÉFICES (0:27 - 0:44) */}
-      <Sequence from={810} durationInFrames={510}>
+      {/* SÉQUENCE 3: BÉNÉFICES (1239-1709, 470f) */}
+      <Sequence from={1239} durationInFrames={470}>
         <Sequence3Benefits />
       </Sequence>
 
-      {/* SÉQUENCE 4: SOCIAL PROOF (0:44 - 0:52) */}
-      <Sequence from={1320} durationInFrames={240}>
+      {/* SÉQUENCE 4: SOCIAL PROOF (1709-1949, 240f) */}
+      <Sequence from={1709} durationInFrames={240}>
         <Sequence4Social />
       </Sequence>
 
-      {/* SÉQUENCE 5: CTA FINAL (0:52 - 1:02) */}
-      <Sequence from={1560} durationInFrames={300}>
+      {/* SÉQUENCE 5: CTA FINAL (1949-2249, 300f) */}
+      <Sequence from={1949} durationInFrames={300}>
         <Sequence5CTA />
       </Sequence>
     </AbsoluteFill>

@@ -12,7 +12,7 @@ import { AnimatedCounter } from "../components/ui/Counter";
 import { GiantSmartphone } from "../components/elements/Smartphone";
 import { PageTurn } from "../transitions/PageTurn";
 
-// Scene 3.1: Gain de Temps (frames 0-180 local, 750-930 global)
+// Scene 3.1: Gain de Temps (frames 0-160 local)
 const GainDeTemps: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -263,7 +263,7 @@ const GainDeTemps: React.FC = () => {
   );
 };
 
-// Scene 3.2: 100% Bio Local (frames 0-150 local, 930-1080 global)
+// Scene 3.2: 100% Bio Local (frames 0-150 local)
 const BioLocal: React.FC = () => {
   const frame = useCurrentFrame();
 
@@ -327,7 +327,7 @@ const BioLocal: React.FC = () => {
   );
 };
 
-// Scene 3.3: Simple & Pratique (frames 0-180 local, 1080-1260 global)
+// Scene 3.3: Simple & Pratique (frames 0-160 local)
 const SimplePratique: React.FC = () => {
   const frame = useCurrentFrame();
 
@@ -432,18 +432,18 @@ const SimplePratique: React.FC = () => {
 export const Sequence3Benefits: React.FC = () => {
   return (
     <AbsoluteFill>
-      {/* Scene 3.1: Time savings */}
-      <Sequence durationInFrames={180}>
+      {/* Scene 3.1: Time savings (160f, trimmed from 180) */}
+      <Sequence durationInFrames={160}>
         <GainDeTemps />
       </Sequence>
 
-      {/* Scene 3.2: Organic local */}
-      <Sequence from={180} durationInFrames={150}>
+      {/* Scene 3.2: Organic local (150f, unchanged) */}
+      <Sequence from={160} durationInFrames={150}>
         <BioLocal />
       </Sequence>
 
-      {/* Scene 3.3: Simple & practical */}
-      <Sequence from={330} durationInFrames={180}>
+      {/* Scene 3.3: Simple & practical (160f, trimmed from 180) */}
+      <Sequence from={310} durationInFrames={160}>
         <SimplePratique />
       </Sequence>
     </AbsoluteFill>

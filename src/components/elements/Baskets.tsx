@@ -14,14 +14,14 @@ const baskets: BasketData[] = [
     color: "#8BC34A",
     price: "$45",
     subtitle: "4 people",
-    veggies: ["🥕", "🥬", "🍅", "🥦", "🍎"],
+    veggies: ["🥕", "🥬", "🍅", "🥦", "🍎", "🥚", "🥩"],
   },
   {
     name: "SOLO",
     color: "#FF6B35",
     price: "$28",
     subtitle: "2 people",
-    veggies: ["🥕", "🍅", "🥒"],
+    veggies: ["🥕", "🍅", "🥒", "🥚", "🥩"],
   },
   {
     name: "VEGGIE",
